@@ -28,7 +28,7 @@ export const resume = {
   phone: '+91 76986 02736',
   email: 'divya.patel11793@gmail.com',
   linkedin: 'https://www.linkedin.com/in/your-username',
-  github: 'https://github.com/your-username',
+  github: 'https://www.linkedin.com/in/divya-patel-06b84117a',
   yearsOfExperience: 9,
   summary:
     'Senior Front-End Developer with 9 years of experience designing and delivering responsive, cross-browser web interfaces for product and service companies. Proficient in React, Next.js, TypeScript, Vue.js and Sitecore, with a strong focus on reusable UI components built in Storybook. Applies AI tools such as Claude to streamline development workflows.',
