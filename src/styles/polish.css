@@ -101,22 +101,107 @@
   animation: reveal-up 0.7s ease backwards;
 }
 
-.section.is-visible > :nth-child(2) { animation-delay: 0.08s; }
-.section.is-visible > :nth-child(3) { animation-delay: 0.16s; }
-.section.is-visible > :nth-child(4) { animation-delay: 0.24s; }
-.section.is-visible > :nth-child(5) { animation-delay: 0.32s; }
-.section.is-visible > :nth-child(n + 6) { animation-delay: 0.4s; }
+.section.is-visible > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+.section.is-visible > :nth-child(3) {
+  animation-delay: 0.16s;
+}
+.section.is-visible > :nth-child(4) {
+  animation-delay: 0.24s;
+}
+.section.is-visible > :nth-child(5) {
+  animation-delay: 0.32s;
+}
+.section.is-visible > :nth-child(n + 6) {
+  animation-delay: 0.4s;
+}
 
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > * {
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > * {
   animation: reveal-up 0.7s ease backwards;
 }
 
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(1) { animation-delay: 0.15s; }
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(2) { animation-delay: 0.25s; }
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(3) { animation-delay: 0.35s; }
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(4) { animation-delay: 0.45s; }
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(5) { animation-delay: 0.55s; }
-.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(n + 6) { animation-delay: 0.65s; }
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(1) {
+  animation-delay: 0.15s;
+}
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(2) {
+  animation-delay: 0.25s;
+}
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(3) {
+  animation-delay: 0.35s;
+}
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(4) {
+  animation-delay: 0.45s;
+}
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(5) {
+  animation-delay: 0.55s;
+}
+.section.is-visible
+  :is(
+    .about__stats,
+    .about__practices,
+    .skills__grid,
+    .timeline,
+    .projects__list,
+    .recognition__grid
+  )
+  > :nth-child(n + 6) {
+  animation-delay: 0.65s;
+}
 
 /* ---------- Scroll progress bar ---------- */
 .scroll-progress {
@@ -211,4 +296,13 @@
     animation: none !important;
     transition: none !important;
   }
+}
+.bg {
+  z-index: 0;
+}
+
+main,
+.footer {
+  position: relative;
+  z-index: 1;
 }

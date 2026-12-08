@@ -1,0 +1,87 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  will-change: transform;
+}
+
+.bg__blob--1 {
+  top: -15vmax;
+  left: -10vmax;
+  width: 45vmax;
+  height: 45vmax;
+  background: var(--orange-4);
+  opacity: 0.25;
+  animation: drift-a 22s ease-in-out infinite alternate;
+}
+
+.bg__blob--2 {
+  right: -8vmax;
+  bottom: -12vmax;
+  width: 38vmax;
+  height: 38vmax;
+  background: var(--orange-5);
+  opacity: 0.25;
+  animation: drift-b 26s ease-in-out infinite alternate;
+}
+
+.bg__blob--3 {
+  top: 40%;
+  left: 45%;
+  width: 26vmax;
+  height: 26vmax;
+  background: var(--orange-1);
+  opacity: 0.12;
+  animation: drift-c 30s ease-in-out infinite alternate;
+}
+
+.bg__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at center, #000 15%, transparent 75%);
+  opacity: 0.5;
+}
+
+.bg__canvas {
+  position: absolute;
+  inset: 0;
+}
+
+@keyframes drift-a {
+  to {
+    transform: translate(12vmax, 10vmax) scale(1.15);
+  }
+}
+
+@keyframes drift-b {
+  to {
+    transform: translate(-10vmax, -8vmax) scale(1.2);
+  }
+}
+
+@keyframes drift-c {
+  to {
+    transform: translate(-14vmax, 6vmax) scale(0.85);
+  }
+}
+
+@media (max-width: 720px) {
+  .bg__blob {
+    filter: blur(60px);
+  }
+
+  .bg__blob--3 {
+    display: none;
+  }
+}

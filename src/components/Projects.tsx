@@ -8,11 +8,7 @@ function getDomain(url: string) {
 
 export default function Projects() {
   return (
-    <Section
-      id="projects"
-      label="04 — Projects"
-      title="Live sites I've worked on."
-    >
+    <Section id="projects" label="04 — Projects" title="Live sites I've worked on.">
       <ul className="projects__list">
         {resume.projects.map((project, index) => (
           <li key={project.name}>

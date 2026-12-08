@@ -12,7 +12,7 @@
   --orange-5: #c86607;
 
   --accent: var(--orange-3);
-    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }

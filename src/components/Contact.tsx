@@ -3,7 +3,7 @@ import Section from './Section';
 import './Contact.css';
 
 export default function Contact() {
-    const phoneLink = `tel:${resume.phone.replace(/[\s-]/g, '')}`;
+  const phoneLink = `tel:${resume.phone.replace(/[\s-]/g, '')}`;
 
   return (
     <Section
@@ -16,8 +16,7 @@ export default function Contact() {
       </a>
 
       <p className="contact__meta">
-        {resume.location} ·{' '}
-        <a href={phoneLink}>{resume.phone}</a>
+        {resume.location} · <a href={phoneLink}>{resume.phone}</a>
       </p>
 
       <div className="contact__actions">

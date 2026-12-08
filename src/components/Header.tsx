@@ -29,7 +29,11 @@ export default function Header() {
         <span className="header__bars" aria-hidden="true" />
       </button>
 
-      <nav id="main-nav" className={`header__nav${open ? ' is-open' : ''}`} aria-label="Main">
+      <nav
+        id="main-nav"
+        className={`header__nav${open ? ' is-open' : ''}`}
+        aria-label="Main"
+      >
         <ul className="header__links">
           {links.map((link) => (
             <li key={link.href}>
