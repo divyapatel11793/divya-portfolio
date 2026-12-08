@@ -24,14 +24,14 @@ export default function Hero() {
           <a className="btn btn--solid" href="#contact">
             Contact me
           </a>
-          <a className="btn btn--outline" href="../../public/Divya Patel - Senior Front-End Developer.pdf" target="_blank">
+          <a className="btn btn--outline" href="/Divya Patel - Senior Front-End Developer.pdf" target="_blank">
             Download resume
           </a>
         </div>
       </div>
 
       <div className="hero__photo">
-        <img src="../../public/divya_patel.webp" alt="Portrait of Divya Patel" width={543} height={724} />
+        <img src="/divya_patel.webp" alt="Portrait of Divya Patel" width={543} height={724} />
       </div>
     </section>
   );
