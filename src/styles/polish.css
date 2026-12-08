@@ -1,0 +1,214 @@
+/* ---------- Typography ---------- */
+.hero__eyebrow,
+.section .section__label,
+.about__subtitle,
+.about__caption,
+.skills__group,
+.recognition__heading,
+.timeline__dates,
+.projects__index,
+.projects__domain {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.projects__domain {
+  text-transform: none;
+}
+
+.hero__name {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.section .section__title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes grow {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ---------- On load ---------- */
+.header {
+  animation: drop-in 0.6s ease backwards;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 5%;
+  right: -5%;
+  width: 50vw;
+  max-width: 650px;
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgb(246 129 33 / 0.22), transparent 65%);
+  pointer-events: none;
+}
+
+.hero__photo {
+  animation:
+    photo-in 0.9s ease 0.2s backwards,
+    float 6s ease-in-out 1.2s infinite;
+}
+
+/* ---------- On scroll ---------- */
+.section:not(.is-visible) > * {
+  opacity: 0;
+}
+
+.section.is-visible > * {
+  animation: reveal-up 0.7s ease backwards;
+}
+
+.section.is-visible > :nth-child(2) { animation-delay: 0.08s; }
+.section.is-visible > :nth-child(3) { animation-delay: 0.16s; }
+.section.is-visible > :nth-child(4) { animation-delay: 0.24s; }
+.section.is-visible > :nth-child(5) { animation-delay: 0.32s; }
+.section.is-visible > :nth-child(n + 6) { animation-delay: 0.4s; }
+
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > * {
+  animation: reveal-up 0.7s ease backwards;
+}
+
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(1) { animation-delay: 0.15s; }
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(2) { animation-delay: 0.25s; }
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(3) { animation-delay: 0.35s; }
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(4) { animation-delay: 0.45s; }
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(5) { animation-delay: 0.55s; }
+.section.is-visible :is(.about__stats, .about__practices, .skills__grid, .timeline, .projects__list, .recognition__grid) > :nth-child(n + 6) { animation-delay: 0.65s; }
+
+/* ---------- Scroll progress bar ---------- */
+.scroll-progress {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: var(--orange-3);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-progress {
+    animation: grow auto linear;
+    animation-timeline: scroll(root);
+  }
+}
+
+/* ---------- Hover ---------- */
+.about__stat,
+.skills__card,
+.timeline__card,
+.recognition__card {
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about__stat:hover,
+.skills__card:hover,
+.timeline__card:hover,
+.recognition__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgb(246 129 33 / 0.14);
+}
+
+.skills__chips li {
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.skills__chips li:hover {
+  background: var(--orange-3);
+  border-color: var(--orange-3);
+  color: var(--bg);
+  transform: translateY(-2px);
+}
+
+.about__practices li {
+  transition: transform 0.2s;
+}
+
+.about__practices li:hover {
+  transform: translateX(6px);
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 480px) {
+  .section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .hero__actions .btn,
+  .contact__actions .btn {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+
+  .timeline__card {
+    padding: 1.25rem;
+  }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .section:not(.is-visible) > * {
+    opacity: 1;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

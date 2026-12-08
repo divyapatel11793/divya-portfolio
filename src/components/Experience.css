@@ -1,0 +1,126 @@
+.timeline {
+  position: relative;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 193px;
+  width: 2px;
+  background: var(--orange-5);
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  column-gap: 3rem;
+  padding-bottom: 2rem;
+}
+
+.timeline__item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline__item::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 187px;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  background: var(--bg);
+  border: 2px solid var(--orange-5);
+  border-radius: 50%;
+}
+
+.timeline__item--current::before {
+  background: var(--orange-3);
+  border-color: var(--orange-3);
+  box-shadow: 0 0 0 5px rgb(246 129 33 / 0.25);
+}
+
+.timeline__dates {
+  margin: 0;
+  padding-top: 2px;
+  color: var(--orange-1);
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.timeline__card {
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.2s;
+}
+
+.timeline__card:hover {
+  border-color: var(--orange-5);
+}
+
+.timeline__role {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff6ea;
+}
+
+.timeline__company {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.35rem 0 1rem;
+  color: var(--orange-1);
+  font-weight: 500;
+}
+
+.timeline__badge {
+  padding: 0.15rem 0.65rem;
+  background: var(--orange-3);
+  border-radius: 999px;
+  color: var(--bg);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.timeline__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.timeline__bullets li::marker {
+  color: var(--orange-4);
+}
+
+@media (max-width: 720px) {
+  .timeline::before {
+    left: 6px;
+  }
+
+  .timeline__item {
+    grid-template-columns: 1fr;
+    row-gap: 0.5rem;
+    padding-left: 2rem;
+  }
+
+  .timeline__item::before {
+    left: 0;
+  }
+
+  .timeline__dates {
+    text-align: left;
+  }
+}

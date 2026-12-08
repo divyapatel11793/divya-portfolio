@@ -1,0 +1,28 @@
+:root {
+  --bg: #17120d;
+  --surface: #221a12;
+  --line: #2e2419;
+  --text: #f5ede3;
+  --muted: #c9b9a5;
+
+  --orange-1: #f0a04f;
+  --orange-2: #ef9638;
+  --orange-3: #f68121;
+  --orange-4: #f2760e;
+  --orange-5: #c86607;
+
+  --accent: var(--orange-3);
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+#root {
+  display: block;
+  width: auto;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  border: 0;
+}

@@ -1,0 +1,81 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.skills__card {
+  grid-column: span 2;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.2s;
+}
+
+/* bottom row: 2 boxes centered on the page */
+.skills__card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.skills__card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.skills__card:hover {
+  border-color: var(--orange-5);
+}
+
+.skills__group {
+  margin-bottom: 1rem;
+  color: var(--orange-1);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.skills__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__chips li {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--orange-5);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+/* tablet: 2 per row, last box centered */
+@media (max-width: 900px) {
+  .skills__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills__card,
+  .skills__card:nth-child(4) {
+    grid-column: auto;
+  }
+
+  .skills__card:nth-child(5) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.5rem);
+  }
+}
+
+/* phone: 1 per row */
+@media (max-width: 600px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills__card:nth-child(5) {
+    width: auto;
+  }
+}

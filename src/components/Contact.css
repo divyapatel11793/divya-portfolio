@@ -1,0 +1,29 @@
+.contact__email {
+  display: inline-block;
+  margin-top: 2rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: var(--orange-3);
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 4.5vw, 3rem);
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+  transition: color 0.2s;
+}
+
+.contact__email:hover {
+  color: var(--orange-1);
+}
+
+.contact__meta {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}

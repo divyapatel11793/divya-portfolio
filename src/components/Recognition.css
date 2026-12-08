@@ -1,0 +1,66 @@
+.recognition__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.recognition__card {
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.2s;
+}
+
+.recognition__card:hover {
+  border-color: var(--orange-5);
+}
+
+.recognition__heading {
+  margin-bottom: 1rem;
+  color: var(--orange-1);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.recognition__main {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #fff6ea;
+}
+
+.recognition__sub {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.recognition__year {
+  margin: 0;
+  color: var(--orange-3);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.recognition__awards {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recognition__awards li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.recognition__awards li:last-child {
+  border-bottom: 0;
+}
